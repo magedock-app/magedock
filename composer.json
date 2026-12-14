@@ -1,0 +1,22 @@
+{
+    "name": "magedock/magedock",
+    "description": "All MageDock modules in one package: the extra admin endpoints and screens for the MageDock app.",
+    "type": "metapackage",
+    "version": "0.1.0",
+    "license": "OSL-3.0",
+    "require": {
+        "magedock/module-core": "^0.1.0",
+        "magedock/module-config": "^0.1.0",
+        "magedock/module-dashboard": "^0.1.0",
+        "magedock/module-cache": "^0.1.0",
+        "magedock/module-admin-users": "^0.1.0",
+        "magedock/module-reviews": "^0.1.0",
+        "magedock/module-newsletter": "^0.1.0",
+        "magedock/module-notifications": "^0.1.0"
+    },
+    "homepage": "https://magedock.app",
+    "support": {
+        "issues": "https://github.com/magedock-app/magedock/issues",
+        "source": "https://github.com/magedock-app/magedock"
+    }
+}
